@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeAlpha - Flashcard Quiz App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Flashcard Quiz</h1>
+
+    <!-- Scoreboard Section -->
+    <div class="scoreboard">
+      <span>✅ Known: <strong id="knownScore">0</strong></span>
+      <span>❌ Practice: <strong id="practiceScore">0</strong></span>
+      <button class="btn-reset" id="resetScoreBtn" title="Reset Score">↺ Reset</button>
+    </div>
+
+    <div class="counter" id="cardCounter">Card 1 of 3</div>
+
+    <!-- Flashcard -->
+    <div class="card-scene" id="cardScene">
+      <div class="card" id="flashcard">
+        <div class="card-face card-front">
+          <p id="questionText">Loading...</p>
+          <span class="hint">Click to flip</span>
+        </div>
+        <div class="card-face card-back">
+          <p id="answerText">Answer</p>
+          <span class="hint">Did you get it right?</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Score Tracking Buttons (Shows when flipped) -->
+    <div class="score-controls hidden" id="scoreControls">
+      <button class="btn-wrong" id="wrongBtn">❌ Need Practice</button>
+      <button class="btn-right" id="rightBtn">✅ Got It Right</button>
+    </div>
+
+    <!-- Navigation Buttons -->
+    <div class="controls">
+      <button class="btn-nav" id="prevBtn">← Prev</button>
+      <button class="btn-flip" id="flipBtn">Show Answer</button>
+      <button class="btn-nav" id="nextBtn">Next →</button>
+      <button class="btn-delete" id="deleteBtn" title="Delete Card">🗑️</button>
+    </div>
+
+    <!-- Add New Flashcard -->
+    <div class="add-section">
+      <h3>Add New Flashcard</h3>
+      <input type="text" id="newQuestion" placeholder="Enter Question..." required>
+      <input type="text" id="newAnswer" placeholder="Enter Answer..." required>
+      <button class="btn-add" id="addBtn">+ Add Card</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
